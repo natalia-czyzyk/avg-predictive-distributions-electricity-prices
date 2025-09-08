@@ -1,5 +1,7 @@
 # Averaging predictive distributions across calibration windows for day-ahead electricity prices
 
+This is an academic project carried out during my M.Sc. studies in Business Intelligence at Wrocław University of Science and Technology.
+
 This repository contains the code, data, and analysis scripts for replicating the results from the article "Averaging Predictive Distributions Across Calibration Windows for Day-Ahead Electricity Price Forecasting" by Tomasz Serafin, Bartosz Uniejewski, and Rafał Weron.
 
 ## Project Overview
